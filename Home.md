@@ -1,1 +1,1 @@
-Welcome to the connect-your-tribe-squad-page wiki!
+Deze leertaak hoort bij sprint 7 "Connect Your Tribe". Dit is een leertaak die je individueel en in een team uitvoert.

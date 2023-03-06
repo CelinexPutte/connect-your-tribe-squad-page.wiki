@@ -9,10 +9,12 @@ Iedereen uit het groepje heeft een onderwerp gekozen en hiervoor zes schetsen ge
 
 <img src="https://user-images.githubusercontent.com/112859814/221129126-b17a0358-88a2-4c94-b63b-ced1dee2d36e.jpg" alt="Eerste schetsen" height=400px>
 
+## Schets 1
 Eerst wilde ik de kalender maken. Hier had ik ook in Figma een design voor gemaakt. Uiteindelijk bleek dit helaas te moeilijk. Hier het design uit Figma:
 
 <img src="https://user-images.githubusercontent.com/112859814/221129784-30516be9-1d1a-4f30-b773-117c17a08cfa.jpg" alt="Kalender in Figma" height=600px>
 
+## Schets 2
 Vervolgens ben ik dus een nieuwe schets gaan maken en daarna heb ik deze ook uitgewerkt in Figma:
 
 <img src="https://user-images.githubusercontent.com/112859814/221130820-fe7ddc8d-3723-4aa8-88cd-34d61c4ba8e6.jpg" alt="Schetsen deel 2" height=400px><br>
